@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <?php include("link.php")?>
+    <style>
+    .product-box {
+        border: 1px solid #eee;
+        padding: 15px;
+        text-align: center;
+        background: #fff;
+        margin-bottom: 30px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .product-box img {
+        width: 220px;
+        height: 220px;
+        object-fit: contain;
+        background: #f9f9f9;
+        margin: 0 auto 20px;
+        display: block;
+    }
+
+    .product-box h3 {
+        font-size: 16px;
+        min-height: 40px;
+        margin-bottom: 20px;
+    }
+
+    .product-box span {
+        font-weight: bold;
+        color: #28a745;
+    }
+
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .col-xl-3,
+    .col-lg-3,
+    .col-md-6,
+    .col-sm-12 {
+        display: flex;
+    }
+    </style>
+</head>
+
+<body>
+    <?php include ("header.php")?>
+    <!-- our product -->
+    <!-- <div class="product">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="title">
+                     <span>We package the products with best services to make you a happy customer.</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div> -->
+    <div class="product-bg">
+        <div class="product-bg-white">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/bag2.jfif" /></i>
+                            <h3>This Is Bag</h3>
+                            <span>2000</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/blackpen.jfif" /></i>
+                            <h3>THis Is Blach Pen </h3>
+                            <span>10</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/box1.jpg" /></i>
+                            <h3>This Box For Maths</h3>
+                            <span>150</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/color1.jfif" /></i>
+                            <h3>This Pen Use For Drawing</h3>
+                            <span>200</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/box5.jfif" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/colorpen1.jpg" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/colorpen6.webp" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/cp1.jfif" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/d1.jfif" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/d7.jfif" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/electic_eraser.webp" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="product-box">
+                            <i><img src="images/eraser4.jpg" /></i>
+                            <h3>Norton Internet Security</h3>
+                            <span>$25.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <?php include ("footer.php")?>
+</body>
+
+</html>

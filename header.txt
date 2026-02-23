@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Page</title>
+    <?php include("link.php")?>
+    <style>
+    .zoom {
+        width: 200px;
+        height: 200px;
+        transition: transform 0.5s ease;
+    }
+
+    .transition {
+        transform: scale(1.2);
+    }
+    </style>
+</head>
+
+<body>
+    <!-- loader  -->
+    <!-- <div class="loader_bg">
+      <div class="loader"><img src="images/loading.gif" alt="Loading..." /></div>
+   </div> -->
+    <!-- end loader -->
+
+    <!-- header -->
+    <header>
+        <div class="header">
+            <!-- Top Section -->
+            <div class="head_top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="top-box">
+                                <ul class="sociel_link">
+                                    <li><a href="#"><i class="fa fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- <div class="col-md-6">
+                     <div class="top-box">xam
+                        <p>long established fact that a reader will be</p>
+                     </div>
+                  </div> -->
+                    </div>
+                </div>
+            </div>
+            <div class="mt-3">
+                <!-- Logo and Menu -->
+                <nav class="navbar navbar-expand-lg text-uppercase" id="mainNav">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xl-4 col-lg-3 col-md-4 col-sm-4 logo_section">
+                                <div class="logo">
+                                    <a href="index.php"><img src="images/logo2.png" class="zoom" alt="logo"
+                                            style="width: 300px; height: auto;" /></a>
+                                </div>
+                            </div>
+                            <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded"
+                                type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+                                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                                Menu
+                                <i class="fas fa-bars"></i>
+                            </button>
+                            <div class="collapse navbar-collapse col-xl-8 col-lg-8 col-md-8 col-sm-8"
+                                id="navbarResponsive">
+                                <ul class="navbar-nav ms-auto">
+                                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                            href="login.php">Login</a></li>
+                                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                            href="crud.php">User
+                                            List</a></li>
+                                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                            href="#about">About</a>
+                                    </li>
+                                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                            href="#contact">Contact</a></li>
+                                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                            href="#contact">Contact</a></li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+                <div>
+
+                    <!-- Masthead-->
+                    <!-- <div class="container">
+                <div class="row">
+                    <div class="col-md-4 logo_section">
+                        <div class="logo">
+                            <a href="index.php"><img src="images/logo2.png" class="zoom" alt="logo"
+                                    style="width: 300px; height: auto;" /></a>
+                        </div>
+                    </div>
+                    <div>
+                        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                            <div class="container-fluid">
+                                <a href="index.php"><img src="images/logo2.png" class="zoom" alt="logo"
+                                        style="width: 300px; height: auto;" /></a>
+                                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#navbarResponsive" aria-controls="navbarResponsive"
+                                    aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse" id="navbarResponsive">
+                                    <ul class="navbar-nav ms-auto">
+                                        <li class="nav-item"><a class="nav-link" href="login.php">Login</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="index.php">Home </a></li>
+                                        <li class="nav-item"><a class="nav-link" href="about.php">About</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.php">Product</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbarResponsive">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                        href="login.php">Login</a></li>
+                                <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                        href="crud.php">User
+                                        List</a></li>
+                                <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                        href="#about">About</a>
+                                </li>
+                                <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                        href="#contact">Contact</a></li>
+                                <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                        href="#contact">Contact</a></li>
+
+                            </ul>
+                        </div>
+                        <div class="menu-area">
+                            <nav class="main-menu">
+                                <ul class="menu-area-main">
+                                    <li><a href="index.php">Home</a></li>
+                                    <li><a href="about.php">About</a></li>
+                                    <li><a href="usertype.php">Users</a></li>
+                                    <li><a href="product.php">Product</a></li>
+                                    <li><a href="contact.php">Contact</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    <div class="col-md-2">
+                        <a class="buy" href="login.php">Login</a>.
+                    </div>
+                </div>
+            </div> -->
+                </div>
+                <?php include("script.php")?>
+    </header>
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Menu with Social Bar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script>
+    // Sidebar toggle JS
+    function toggleMenu() {
+        let sidebar = document.getElementById("sidebar");
+        if (sidebar.style.left === "0px") {
+            sidebar.style.left = "-250px";
+        } else {
+            sidebar.style.left = "0px";
+        }
+    }
+    </script>
+</head>
+
+<body style="margin:0; font-family: Arial, sans-serif;">
+
+    <!-- Social Links Bar -->
+    <div style="background-color:#f4c21a; padding:10px 20px; text-align:right;">
+        <a href="#" style="margin:0 10px; color:#000; font-size:20px; text-decoration:none;">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" style="margin:0 10px; color:#000; font-size:20px; text-decoration:none;">
+            <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" style="margin:0 10px; color:#000; font-size:20px; text-decoration:none;">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" style="margin:0 10px; color:#000; font-size:20px; text-decoration:none;">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+    </div>
+
+    <!-- Header -->
+    <div
+        style="display:flex; justify-content:space-between; align-items:center; padding:15px 20px; background-color:#fff;">
+        <div>
+            <img src="your-logo.png" alt="Logo" style="max-height:60px;">
+        </div>
+        <button onclick="toggleMenu()"
+            style="background:#00cba9; color:#fff; padding:12px 25px; font-weight:bold; border:none; border-radius:10px; cursor:pointer;">
+            MENU ☰
+        </button>
+    </div>
+
+    <!-- Sidebar Menu -->
+    <div id="sidebar"
+        style="position:fixed; top:0; left:-250px; width:250px; height:100%; background:#223344; color:white; padding:20px; transition:0.3s;">
+        <h2 style="margin-top:40px;">TMTBCA TY-B STUDENT</h2>
+        <p style="margin:20px 0; font-weight:bold;">LOGIN</p>
+        <p style="margin:20px 0; font-weight:bold;">USER LIST</p>
+        <p style="margin:20px 0; font-weight:bold;">ABOUT</p>
+        <p style="margin:20px 0; font-weight:bold;">CONTACT</p>
+    </div>
+
+</body>
+
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Page</title>
+    <?php include("link.php")?>
+    <style>
+    .zoom {
+        width: 200px;
+        height: 200px;
+        transition: transform 0.5s ease;
+    }
+
+    .transition {
+        transform: scale(1.2);
+    }
+    </style>
+</head>
+
+<body>
+    <!-- loader  -->
+    <!-- <div class="loader_bg">
+      <div class="loader"><img src="images/loading.gif" alt="Loading..." /></div>
+   </div> -->
+    <!-- end loader -->
+
+    <!-- header -->
+    <header>
+        <div class="header">
+            <!-- Top Section -->
+            <div class="head_top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="top-box">
+                                <ul class="sociel_link">
+                                    <li><a href="#"><i class="fa fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- <div class="col-md-6">
+                     <div class="top-box">xam
+                        <p>long established fact that a reader will be</p>
+                     </div>
+                  </div> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Masthead-->
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 logo_section">
+                        <div class="logo">
+                            <a href="index.php"><img src="images/logo2.png" class="zoom" alt="logo"
+                                    style="width: 300px; height: auto;" /></a>
+                        </div>
+                    </div>
+                        <div class="menu-area col-md-8" >
+                            <nav class="main-menu">
+                                <ul class="menu-area-main">
+                                    <li><a href="index.php">Home</a></li>
+                                    <li><a href="about.php">About</a></li>
+                                    <li><a href="usertype.php">Users</a></li>
+                                    <li><a href="product.php">Product</a></li>
+                                    <li><a href="contact.php">Contact</a></li>
+                                    <li><a href="login.php">Login</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                </div>
+            </div>
+        </div>
+        <?php include("script.php")?>
+    </header>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Page</title>
+    <?php include("link.php")?>
+    <!-- Make sure link.php has Bootstrap CSS & FontAwesome -->
+    <style>
+    .zoom {
+        width: 200px;
+        height: 200px;
+        transition: transform 0.5s ease;
+    }
+
+    .transition {
+        transform: scale(1.2);
+    }
+
+    /* .logo img {
+        max-width: 300px;
+        height: auto;
+    } */
+    </style>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <div class="header">
+            <!-- Top Section -->
+            <div class="head_top ">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="top-box">
+                                <ul class="sociel_link">
+                                    <li><a href="#"><i class="fa fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navbar Section -->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+                <div class="container">
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="index.php">
+                        <img src="images/logo2.png" class="zoom" alt="logo" style="width: 300px; height: auto;">
+                    </a>
+
+                    <!-- Mobile Toggle Button -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>Menu
+                    </button>
+
+                    <!-- Menu Links -->
+                    <div class="collapse navbar-collapse" id="mainNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.php">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="usertype.php">Users</a></li>
+                            <li class="nav-item"><a class="nav-link" href="product.php">Product</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link" href="login.php">Login</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <?php include("script.php")?>
+        <!-- Make sure script.php has Bootstrap JS -->
+    </header>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <script src="js/jquery.min.js"></script>
+<script src="js/popper.min.js"></script> -->
+
+<!-- jQuery (if you still use old plugins) -->
+<script src="js/jquery.min.js"></script>
+
+<!-- Bootstrap JS (Bundle includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Swiper (if you use it) -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+<script>
+$(document).ready(function() {
+    // $(".fancybox").fancybox({
+    //     openEffect: "none",
+    //     closeEffect: "none"
+    // });
+    $(".zoom").hover(function() {
+        $(this).addClass('transition');
+    }, function() {
+        $(this).removeClass('transition');
+    });
+
+    // Loader hide after 1.5 seconds
+    // setTimeout(function() {
+    //     $(".loader_bg").fadeOut();
+    // }, 1500);
+});
+
+function changeForm() {
+    let type = document.getElementById("usertype").value;
+    let signupLink = document.getElementById("signup-link");
+    let guestLink = document.getElementById("guest-link");
+
+    if (type === "admin") {
+        signupLink.style.display = "none";
+        guestLink.style.display = "none";
+    } else if (type === "user") {
+        signupLink.style.display = "block";
+        guestLink.style.display = "block"; // User saathe Guest link pan show
+    }
+}
+</script> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Page</title>
+    <?php include("link.php")?>
+    <!-- Make sure link.php has Bootstrap CSS & FontAwesome -->
+    <style>
+    .zoom {
+        width: 200px;
+        height: 200px;
+        transition: transform 0.5s ease;
+    }
+
+    .transition {
+        transform: scale(1.2);
+    }
+
+    /* .logo img {
+        max-width: 300px;
+        height: auto;
+    } */
+    </style>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <div class="header">
+            <!-- Top Section -->
+            <div class="head_top ">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="top-box">
+                                <ul class="sociel_link">
+                                    <li><a href="#"><i class="fa fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navbar Section -->
+            <nav class="navbar navbar-expand-lg text-uppercase" id="mainNav">
+                <div class="container">
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="index.php">
+                        <img src="images/logo2.png" alt="logo" style="max-width:200px; height:auto;">
+                    </a>
+
+                    <!-- Mobile Toggle Button -->
+                    <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+                        aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                        Menu <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Menu Links -->
+                    <div class="collapse navbar-collapse" id="navbarResponsive">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                    href="index.php">Home</a></li>
+                            <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                    href="about.php">About</a></li>
+                            <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                    href="usertype.php">Users</a></li>
+                            <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                    href="product.php">Product</a></li>
+                            <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                    href="contact.php">Contact</a></li>
+                            <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
+                                    href="login.php">Login</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+        </div>
+
+        <!-- Make sure script.php has Bootstrap JS -->
+    </header>
+    <?php include("script.php")?>
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+<!-- Source Codes By CodingNepal - www.codingnepalweb.com -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form </title>
+    <link rel="stylesheet" href="style.css" />
+    
+</head>
+
+<body>
+    <section>
+        <div class="login_form">
+            <!-- Login form container -->
+            <form action="#">
+                <h3>Log in with</h3>
+                <!-- <div class="login_option"> -->
+                    <!-- Google button -->
+                    <!-- <div class="option">
+                    <a href="#">
+                        <img src="logos/google.png" alt="Google" />
+                        <span>Google</span>
+                    </a>
+                </div> -->
+                    <!-- Apple button -->
+                    <!-- <div class="option">
+                    <a href="#">
+                        <img src="logos/apple.png" alt="Apple" />
+                        <span>Apple</span>
+                    </a>
+                </div> -->
+                <!-- </div> -->
+                <!-- Login option separator -->
+                <!-- <p class="separator">
+                <span>or</span>
+            </p> -->
+                <!-- Email input box -->
+                <div class="input_box">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter email address" required />
+                </div>
+                <!-- Paswwrod input box -->
+                <div class="input_box">
+                    <div class="password_title">
+                        <label for="password">Password</label>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+                    <input type="password" id="password" placeholder="Enter your password" required />
+                </div>
+                <!-- Login button -->
+                <button type="submit">Log In</button>
+                <p class="sign_up">Don't have an account? <a href="#">Sign up</a></p>
+            </form>
+        </div>
+    </section>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+<section class="page-section portfolio" id="portfolio">
+        <div class="container">
+            <div class="container mt-1 mb-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 col-xl-7">
+                        <form action="" method="post" class="card shadow p-4 login-card">
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" name="txtemail" id="txtemail" class="form-control"
+                                    placeholder="Enter email address" >
+                            </div>
+
+                            <div class="mb-2">
+                                <label class="form-label">Password</label>
+                                <input type="password" name="txtpassword" id="txtpassword" class="form-control"
+                                    placeholder="Enter your password" >
+                            </div>
+
+                            <div class="mb-3 text-end">
+                                <a href="change_password.php" class="text-decoration-none">Forget password?</a>
+                            </div>
+
+                            <div class="d-grid mb-3 text-center">
+                                <button type="submit" name="btnlogin" class="btn btn-primary login-btn">LOG IN</button>
+                            </div>
+
+                            <div id="signup-link" class="text-center">
+                                Don’t have an account? <a href="admin_register.php"
+                                    class="text-decoration-none">Register</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <?php include("config.php");
+$aname = $_SESSION["user"]; 
+?>
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+    <?php include("link.php")?>
+    <style>
+    /* body {
+            font-family: Arial, sans-serif;
+            background:#f5f5f5;
+            margin:0;
+            padding:0;
+        }
+                .container {
+            display:grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap:20px;
+            padding:30px;
+        }
+        .card {
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 0px 5px rgba(0,0,0,0.2);
+            text-align:center;
+            transition:0.3s;
+        }
+        .card:hover {
+            background:#ecf0f1;
+            transform:scale(1.05);
+        }
+        .card a {
+            text-decoration:none;
+            color:#2c3e50;
+            font-weight:bold;
+        } */
+    .header {
+        background: #62d82bff;
+        color: rgba(255, 255, 255, 1);
+        padding: 15px;
+        text-align: center;
+    }
+
+    .header h1 {
+        margin: 0;
+    }
+
+    .dashboard_sidebar {
+        position: fixed;
+        top: 0;
+        background-color: darkcyan;
+        height: 100%;
+        width: 200px;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Welcome <?= $aname ?> - Admin Dashboard</h1>
+    </div>
+
+    <div class="dashboard_sidebar">
+        <ul>
+            <li><a href="manage_brand.php">Manage Brand</a></li>
+            <li><a href="manage_category.php">Manage Category</a></li>
+            <li><a href="manage_subcategory.php">Manage Subcategory</a></li>
+            <li><a href="manage_product.php">Manage Product</a></li>
+            <li><a href="manage_orders.php">Manage Orders</a></li>
+        </ul>
+    </div>
+    <?php include("script.php")?>
+</body>
+
+</html>
+
+
+
+
+
+
+<?php
+include("config.php");
+$msg="";
+
+# EDIT data fetch
+$editData = null;
+if(isset($_POST['edit'])){
+    $id = intval($_POST['id']);
+    $result = $link->query("SELECT * FROM tblproducts WHERE pid=$id");
+    $editData = $result->fetch_assoc();
+}
+
+# ADD new product
+if($_SERVER['REQUEST_METHOD']==='POST'){
+  if(isset($_POST['add'])){
+    $name    = $_POST['name'] ?? '';
+    $desc    = $_POST['description'] ?? '';
+    $brand   = $_POST['brand_id'] ?? 0;
+    $cat     = $_POST['category_id'] ?? 0;
+    $sub     = $_POST['subcategory_id'] ?? 0;
+    $qty     = $_POST['qty'] ?? 0;
+    $regular = $_POST['regularprice'] ?? 0;
+    $sale    = $_POST['saleprice'] ?? 0;
+
+    $imgName = null;
+    if(!empty($_FILES['image']['name'])){
+        $imgName = time()."_".$_FILES['image']['name'];
+        move_uploaded_file($_FILES['image']['tmp_name'],"images/".$imgName);
+    }
+
+    $stmt = $link->prepare("INSERT INTO tblproducts
+      (pname,b_id,c_id,sub_id,qty,regularprice,saleprice,description,image) 
+      VALUES(?,?,?,?,?,?,?,?,?)");
+    $stmt->bind_param("siiiiddss",$name,$brand,$cat,$sub,$qty,$regular,$sale,$desc,$imgName);
+    $msg = $stmt->execute() ? "✅ Product Added Successfully" : "❌ Error: ".$link->error; 
+    $stmt->close();
+  }
+
+  # UPDATE product
+  if(isset($_POST['update'])){
+    $id      = intval($_POST['id']);
+    $name    = $_POST['name'] ?? '';
+    $desc    = $_POST['description'] ?? '';
+    $brand   = $_POST['brand_id'] ?? 0;
+    $cat     = $_POST['category_id'] ?? 0;
+    $sub     = $_POST['subcategory_id'] ?? 0;
+    $qty     = $_POST['qty'] ?? 0;
+    $regular = $_POST['regularprice'] ?? 0;
+    $sale    = $_POST['saleprice'] ?? 0;
+
+    $imgUpdate = "";
+    if(!empty($_FILES['image']['name'])){
+        $imgName = time()."_".$_FILES['image']['name'];
+        move_uploaded_file($_FILES['image']['tmp_name'],"images/".$imgName);
+        $imgUpdate = ", image='$imgName'";
+    }
+
+    $sql = "UPDATE tblproducts 
+            SET pname='$name', b_id=$brand, c_id=$cat, sub_id=$sub, 
+                qty=$qty, regularprice=$regular, saleprice=$sale, 
+                description='$desc' $imgUpdate
+            WHERE pid=$id";
+    $msg = $link->query($sql) ? "✅ Product Updated" : "❌ Error: ".$link->error;
+  }
+
+  # DELETE product
+  if(isset($_POST['delete'])){
+    $id = intval($_POST['id'] ?? 0);
+    $link->query("DELETE FROM tblproducts WHERE pid=$id");
+    $msg="Product Deleted";
+  }
+}
+
+# Dropdown data
+$brands = $link->query("SELECT * FROM tbl_brand");
+$cats   = $link->query("SELECT * FROM tbl_category");
+$subs   = $link->query("SELECT * FROM tbl_subcategory");
+
+# Product list
+$res = $link->query("SELECT p.pid,p.pname,p.saleprice,
+                            b.b_name,c.c_name 
+                     FROM tblproducts p 
+                     LEFT JOIN tbl_brand b ON p.b_id=b.b_id
+                     LEFT JOIN tbl_category c ON p.c_id=c.c_id
+                     ORDER BY p.pid DESC");
+?>
+
+<h2><?= $editData ? "Edit Product" : "Add Product" ?></h2>
+<?php if($msg): ?><div class="alert"><?= $msg ?></div><?php endif; ?>
+
+<form method="post" enctype="multipart/form-data">
+    <input type="hidden" name="id" value="<?= $editData['pid'] ?? '' ?>">
+
+    <label>Name</label>
+    <input type="text" name="name" value="<?= $editData['pname'] ?? '' ?>" required>
+
+    <label>Brand</label>
+    <select name="brand_id">
+        <?php 
+        $brands->data_seek(0); 
+        while($b=$brands->fetch_assoc()): ?>
+        <option value="<?= $b['b_id'] ?>" 
+          <?= ($editData && $editData['b_id']==$b['b_id'])?"selected":"" ?>>
+          <?= $b['b_name'] ?>
+        </option>
+        <?php endwhile; ?>
+    </select>
+
+    <label>Category</label>
+    <select name="category_id">
+        <?php 
+        $cats->data_seek(0); 
+        while($c=$cats->fetch_assoc()): ?>
+        <option value="<?= $c['c_id'] ?>" 
+          <?= ($editData && $editData['c_id']==$c['c_id'])?"selected":"" ?>>
+          <?= $c['c_name'] ?>
+        </option>
+        <?php endwhile; ?>
+    </select>
+
+    <label>Subcategory</label>
+    <select name="subcategory_id">
+        <?php 
+        $subs->data_seek(0); 
+        while($s=$subs->fetch_assoc()): ?>
+        <option value="<?= $s['sub_id'] ?>" 
+          <?= ($editData && $editData['sub_id']==$s['sub_id'])?"selected":"" ?>>
+          <?= $s['sub_name'] ?>
+        </option>
+        <?php endwhile; ?>
+    </select>
+
+    <label>Quantity</label>
+    <input type="number" name="qty" value="<?= $editData['qty'] ?? 0 ?>">
+
+    <label>Regular Price</label>
+    <input type="number" step="0.01" name="regularprice" 
+           value="<?= $editData['regularprice'] ?? '' ?>">
+
+    <label>Sale Price</label>
+    <input type="number" step="0.01" name="saleprice" 
+           value="<?= $editData['saleprice'] ?? '' ?>">
+
+    <label>Description</label>
+    <textarea name="description"><?= $editData['description'] ?? '' ?></textarea>
+
+    <label>Image</label>
+    <input type="file" name="image">
+    <?php if($editData && $editData['image']): ?>
+      <img src="images/<?= $editData['image'] ?>" width="80">
+    <?php endif; ?>
+
+    <button class="btn" name="<?= $editData ? 'update' : 'add' ?>">
+      <?= $editData ? 'Update Product' : 'Add Product' ?>
+    </button>
+</form>
+
+<hr>
+<h3>All Products</h3>
+<table class="table" border="1" cellpadding="5">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Brand</th>
+        <th>Category</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+    <?php while($row=$res->fetch_assoc()): ?>
+    <tr>
+        <td><?= $row['pid'] ?></td>
+        <td><?= $row['pname'] ?></td>
+        <td><?= $row['b_name'] ?></td>
+        <td><?= $row['c_name'] ?></td>
+        <td><?= $row['saleprice'] ?></td>
+        <td>
+            <form method="post" style="display:inline">
+                <input type="hidden" name="id" value="<?= $row['pid'] ?>">
+                <button class="btn" name="edit">Edit</button>
+            </form>
+            <form method="post" style="display:inline">
+                <input type="hidden" name="id" value="<?= $row['pid'] ?>">
+                <button class="btn" name="delete">Delete</button>
+            </form>
+        </td>
+    </tr>
+    <?php endwhile; ?>
+</table>
+
+<?php include("footer.php"); ?>
+
+
+
+
+<?php
+// config file include
+include("config.php");
+
+// Fetch all products with brand, category, subcategory join
+$sql = "SELECT p.pid, p.pname, p.size, p.color, p.qty, 
+               p.regularprice, p.saleprice, p.description, p.image,
+               b.b_name, c.c_name, s.sub_name
+        FROM tblproducts p
+        LEFT JOIN tbl_brand b ON p.b_id = b.b_id
+        LEFT JOIN tbl_category c ON p.c_id = c.c_id
+        LEFT JOIN tbl_subcategory s ON p.sub_id = s.sub_id
+        ORDER BY p.pid DESC";
+
+$result = $link->query($sql);
+
+if(!$result){
+    die("Query Error: ".$link->error);
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Products</title>
+    <!-- <link rel="stylesheet" href="css/bootstrap.min.css"> -->
+    <?php include("link.php")?>
+    <style>
+    .container {
+        margin-top: 30px;
+    }
+
+    table img {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+    }
+
+    .btn {
+        margin: 2px;
+    }
+
+    .header-bar {
+        background: #d9e5f1ff;
+        padding: 15px;
+        text-align: center;
+    }
+
+    body {
+        background: #f8f9fa;
+    }
+
+    .sidebar {
+        width: 250px;
+        background: #343a40;
+        color: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        padding: 15px;
+    }
+
+    .main {
+        margin-left: 250px;
+        padding: 20px;
+    }
+
+    .sidebar h4 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: white;
+    }
+
+    .sidebar a {
+        display: block;
+        padding: 10px;
+        color: white;
+        text-decoration: none;
+    }
+
+    .sidebar a:hover {
+        background: #495057;
+    }
+
+    table {
+        width: auto;
+        margin: auto;
+        border-collapse: collapse;
+        background: #fff;
+    }
+
+    th,
+    td {
+        border: 3px solid #ccc;
+        padding: 15px;
+        text-align: center;
+    }
+
+    th {
+        background: #2c3e50;
+        color: #fff;
+    }
+
+    .view {
+        background: #3498db;
+        color: white;
+    }
+
+    .del {
+        background: #e74c3c;
+        color: white;
+    }
+
+    .msg {
+        text-align: center;
+        color: green;
+        margin: 10px;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div>
+            <h4>
+                <img src="images/banner.png" alt="" width:30; height:30;>
+                Online Stationery Shop
+            </h4>
+        </div>
+        <a href="admin_dashboard.php">Dashboard</a>
+        <a href="a_manage_product.php">Manage Products</a>
+        <a href="a_manage_brand.php">Manage Brands</a>
+        <a href="a_manage_category.php">Manage Categories</a>
+        <a href="a_manage_subcategory.php">Manage Subcategories</a>
+        <a href="a_manage_orders.php">Manage Orders</a>
+        <a href="a_manage_discounts.php">Manage Discounts</a>
+        <a href="a_manage_subscribers.php">Manage Subscribers</a>
+        <a href="a_view_customers.php">View Customers</a>
+        <a href="a_view_feedback.php">View Feedback</a>
+        <a href="a_reports.php">Reports</a>
+        <a href="admin_logout.php">Logout</a>
+    </div>
+
+    <div class="main">
+        <div class="header-bar">
+            <h2>Manage Products</h2>
+        </div>
+
+        <div class="container">
+            <a href="a_add_product.php" class="btn btn-primary mb-3">Add Product</a>
+
+            <table class="table table-bordered table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Brand</th>
+                        <th>Category</th>
+                        <th>Subcategory</th>
+                        <th>Size</th>
+                        <th>Color</th>
+                        <th>Quantity</th>
+                        <th>Regular Price</th>
+                        <th>Sale Price</th>
+                        <th>Description</th>
+                        <th>Image</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <?php while($row = $result->fetch_assoc()): ?>
+                    <tr>
+                        <td><?= $row['pname'] ?></td>
+                        <td><?= $row['b_name'] ?></td>
+                        <td><?= $row['c_name'] ?></td>
+                        <td><?= $row['sub_name'] ?></td>
+                        <td><?= $row['size'] ?></td>
+                        <td><?= $row['color'] ?></td>
+                        <td><?= $row['qty'] ?></td>
+                        <td><?= $row['regularprice'] ?></td>
+                        <td><?= $row['saleprice'] ?></td>
+                        <td style="max-width:200px;"><?= $row['description'] ?></td>
+                        <td><img src="images/<?= $row['image'] ?>" alt=""></td>
+                        <td>
+                            <a href="edit_product.php?id=<?= $row['pid'] ?>" class="btn btn-sm btn-warning">Edit</a>
+                            <a href="delete_product.php?id=<?= $row['pid'] ?>"
+                                onclick="return confirm('Are you sure to delete this product?')"
+                                class="btn btn-sm btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                    <?php endwhile; ?>
+                </tbody>
+            </table>
+        </div>
+        <?php include("script.php")?>
+</body>
+
+</html>
+
+
+
+
+<?php 
+session_start();
+include("config.php");
+
+// --- Check if admin is logged in ---
+if(!isset($_SESSION["sid"]) || $_SESSION["sid"] == null){
+    header("Location: login.php");
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard - Stationery Shop</title>
+    <?php include("link.php")?>
+    <!-- Bootstrap CSS -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+    <!-- Custom CSS -->
+    <style>
+    body {
+        background: #f8f9fa;
+    }
+
+    header {
+        background: #343a40;
+        color: white;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    header .logo {
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    header input {
+        width: 40%;
+        padding: 5px;
+        border-radius: 5px;
+        border: none;
+    }
+
+    .sidebar {
+        background: #fff;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .product-card {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 15px;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .product-card:hover {
+        box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.2);
+        transform: translateY(-5px);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: contain;
+    }
+
+    footer {
+        margin-top: 20px;
+        background: #343a40;
+        color: white;
+        text-align: center;
+        padding: 10px;
+    }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo mr-4">📚 Stationery Shop</div>
+        <input type="text" placeholder="Search stationery items...">
+        <div class="mt-4">
+            <a href="cart.php" class="btn btn-warning btn-sm"> Cart</a>
+            <a href="wishlist.php" class="btn btn-danger btn-sm"> Wishlist</a>
+            <a href="u_profile.php" class="btn btn-light btn-sm"> Profile</a>
+            <a href="logout.php" class="btn btn-outline-light btn-sm"> Logout</a>
+        </div>
+    </header>
+
+    <div class="container mt-4">
+        <div class="row">
+
+            <div class="col-md-2">
+                <div class="sidebar">
+                    <h5> Categories</h5>
+                    <ul class="list-group">
+                        <li class="list-group-item"><a href="#"> Pens & Pencils</a></li>
+                        <li class="list-group-item"><a href="#"> Notebooks</a></li>
+                        <li class="list-group-item"><a href="#"> Files & Folders</a></li>
+                        <li class="list-group-item"><a href="#"> Bags</a></li>
+                        <li class="list-group-item"><a href="#"> Colors & Art</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <h4 class="mb-3"> Available Stationery Items</h4>
+                <div class="row">
+                    <?php
+                        $sql = "SELECT * FROM tblproducts";
+                        $result = $link->query($sql);
+
+                        if(!$result){
+                            die("Query Failed: " . $link->error); // Debug માટે error બતાવશે
+                        }
+
+                        while($row = $result->fetch_assoc()){
+                            echo "
+                            <div class='col-md-4 mb-4'>
+                            <div class='product-card'>
+                                <a href='u_product_details.php?pid=".$row['pid']."'>
+                                    <img src='images/".$row['image']."' alt='".$row['pname']."'>
+                                </a>
+                                <h6 class='mt-2'>".$row['pname']."</h6>
+                                <p class='text-success fw-bold'>₹".$row['price']."</p>
+                                <a href='cart.php?add=".$row['pid']."' class='btn btn-primary btn-sm'>Add to Cart</a>
+                                <a href='wishlist.php?add=".$row['pid']."' class='btn btn-outline-danger btn-sm'>❤</a>
+                            </div>
+                            </div>
+                            ";
+                        }
+                    ?>
+                </div>
+            </div>
+        </div>
+    </div>
+    <?php include("link.php")?>
+
+    <!-- Bootstrap JS -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
+</body>
+
+</html>
+  
+
+
+
+
+
+<?php
+session_start();
+include("config.php");
+
+// If user not logged in, redirect
+if(!isset($_SESSION['sid'])){
+    header("Location: login.php");
+    exit();
+}
+
+// Calculate total
+$grandTotal = 0;
+$items = [];
+if(isset($_SESSION['cart'])){
+    foreach($_SESSION['cart'] as $cartItem){
+        // If $_SESSION['cart'] ma only pid hoy
+        $pid = is_array($cartItem) ? $cartItem['pid'] : $cartItem;
+        $qty = is_array($cartItem) ? $cartItem['qty'] : 1;
+
+        // Correct table + column names check karo
+        $sql = "SELECT * FROM tbl_product WHERE pid = $pid"; 
+        $res = $link->query($sql);
+
+        if($res && $row = $res->fetch_assoc()){
+            $row['qty'] = $qty; // add qty to row
+            $items[] = $row;
+            $grandTotal += $row['price'] * $qty;
+        }
+    }
+}
+
+// Handle Order Submit
+if(isset($_POST['placeorder'])){
+    $name    = $_POST['name'];
+    $address = $_POST['address'];
+    $city    = $_POST['city'];
+    $pincode = $_POST['pincode'];
+    $payment = $_POST['payment'];
+    $card    = $_POST['cardno'];
+
+    $status = "Pending"; // default
+
+    $sql = "INSERT INTO tbl_order (uid, pname, shipping_order, final_price, alt_mobile, status, payment_card, order_date) 
+            VALUES ('".$_SESSION['sid']."','$name','$address, $city - $pincode','$total','','$status','$card',NOW())";
+    if(mysqli_query($link,$sql)){
+        $order_id = mysqli_insert_id($link);
+
+        // Insert order items
+        foreach($items as $row){
+            $pid = $row['pid'];
+            $price = $row['price'];
+            $qty = 1; // simple 1 quantity
+            mysqli_query($link,"INSERT INTO tbl_order_items(order_id,pid,qty,price) VALUES('$order_id','$pid','$qty','$price')");
+        }
+
+        // Clear cart
+        // unset($_SESSION['cart']);
+        
+        header("Location: order_detail.php?oid=".$order_id);
+        exit();
+    }
+}
+?>
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Checkout</title>
+    <?php include("link.php")?>
+    <style>
+    .form-select {
+        height: 50px;
+        font-size: 16px;
+        padding: 10px;
+    }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-4">
+        <h5>Cart Summary</h5>
+        <ul class="list-group mb-3">
+            <?php foreach($items as $row){ ?>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <img src="images/<?php echo $row['image']; ?>" width="50" height="50">
+                    <?php echo $row['pname']; ?>
+                    <small class="text-muted">x <?php echo $row['qty']; ?></small>
+                </div>
+                <span>₹<?php echo $row['price'] * $row['qty']; ?></span>
+            </li>
+            <?php } ?>
+        </ul>
+        <h5>Total Price: ₹<?php echo $grandTotal; ?></h5>
+
+        <!-- Shipping + Payment Form -->
+        <div class="col-md-6">
+            <form method="POST">
+                <h5>Shipping Details</h5>
+                <div class="mb-2">
+                    <input type="text" name="name" class="form-control" placeholder="Full Name" required>
+                </div>
+                <div class="mb-2">
+                    <input type="text" name="address" class="form-control" placeholder="Address" required>
+                </div>
+                <div class="mb-2">
+                    <input type="text" name="city" class="form-control" placeholder="City" required>
+                </div>
+                <div class="mb-2">
+                    <input type="text" name="pincode" class="form-control" placeholder="Pincode" required>
+                </div>
+
+                <h5 class="mt-3">Payment Details</h5>
+                <div class="mb-2">
+                    <select name="payment" class="form-select" required>
+                        <option value="COD">Cash on Delivery</option>
+                        <option value="Card">Debit/Credit Card</option>
+                        <option value="UPI">UPI</option>
+                    </select>
+                </div>
+                <div class="mb-2">
+                    <input type="text" name="cardno" class="form-control" placeholder="Card/UPI No">
+                </div>
+
+                <button type="submit" name="placeorder" class="btn btn-warning w-100">Place Order</button>
+            </form>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
+
+
+
+
+
+<?php
+session_start();
+include("config.php");
+
+// If cart not created yet or empty
+if(!isset($_SESSION['cart']) || empty($_SESSION['cart'])){
+    echo "<div class='alert alert-info'>Cart is empty! <a href='user_dashboard.php'>Shop Now</a></div>";
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+    <?php include("link.php")?>
+    <style>
+    .cart-img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+    }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-4">
+        <h2 class="mb-3"> Checkout</h2>
+
+        <h4>Order Summary</h4>
+        <table class="table table-bordered bg-white">
+            <thead class="table-dark">
+                <tr>
+                    <th>Image</th>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <?php 
+        $grandTotal = 0;
+        foreach($_SESSION['cart'] as $item): 
+            $total = $item['price'] * $item['qty'];
+            $grandTotal += $total;
+        ?>
+                <tr>
+                    <td><img src="images/<?= $item['image'] ?>" class="cart-img"></td>
+                    <td><?= $item['pname'] ?></td>
+                    <td>₹<?= $item['price'] ?></td>
+                    <td><?= $item['qty'] ?></td>
+                    <td>₹<?= $total ?></td>
+                </tr>
+                <?php endforeach; ?>
+                <tr>
+                    <td colspan="4" class="text-end"><b>Grand Total:</b></td>
+                    <td><b>₹<?= $grandTotal ?></b></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h4 class="mt-4">Shipping Details</h4>
+        <form method="post" action="place_order.php">
+            <div class="mb-2">
+                <input type="text" name="name" class="form-control" placeholder="Full Name" required>
+            </div>
+            <div class="mb-2">
+                <input type="text" name="address" class="form-control" placeholder="Address" required>
+            </div>
+            <div class="mb-2">
+                <input type="text" name="city" class="form-control" placeholder="City" required>
+            </div>
+            <div class="mb-2">
+                <input type="text" name="pincode" class="form-control" placeholder="Pincode" required>
+            </div>
+
+            <h4 class="mt-3">Payment Details</h4>
+            <div class="mb-2">
+                <select name="payment" class="form-select" required>
+                    <option value="COD">Cash on Delivery</option>
+                    <option value="Card">Debit/Credit Card</option>
+                    <option value="UPI">UPI</option>
+                </select>
+            </div>
+            <div class="mb-2">
+                <input type="text" name="cardno" class="form-control" placeholder="Card/UPI No">
+            </div>
+
+            <button type="submit" name="placeorder" class="btn btn-success w-100 mb-5">Place Order</button>
+        </form>
+    </div>
+    <?php include("script.php")?>
+</body>
+
+</html>
+
+
+<?php
+include("config.php");
+session_start();
+
+// Check if Order ID pass thayu che
+if (!isset($_GET['o_id'])) {
+    die("Order ID Missing!");
+}
+
+$oid = intval($_GET['o_id']); // Safe integer
+
+// Fetch order details with user
+$sql = "SELECT o.*, u.uname 
+        FROM tbl_order o 
+        JOIN tbl_user u ON o.uid=u.uid 
+        WHERE o.o_id='$oid'";
+$res = mysqli_query($link, $sql);
+
+if (!$res || mysqli_num_rows($res) == 0) {
+    die("Order Not Found!");
+}
+
+$order = mysqli_fetch_assoc($res);
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Order Details</title>
+    <?php include("link.php")?>
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+    <style>
+    body {
+        background: #ffeaea;
+    }
+
+    .order-card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .order-card h4 {
+        color: #333;
+        font-weight: bold;
+    }
+
+    .thank-msg {
+        color: green;
+        font-weight: 500;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <div class="order-card">
+            <h4>Order Details</h4>
+            <hr>
+            <p><b>Order ID:</b> <?= $order['o_id'] ?></p>
+            <p><b>User Name:</b> <?= $order['uname'] ?></p>
+            <p><b>Shipping Address:</b> <?= $order['shipping_order'] ?></p>
+            <p><b>Final Price:</b> ₹<?= $order['final_price'] ?></p>
+            <p><b>Alternative Mobile:</b> <?= $order['alt_mobile'] ?></p>
+            <p><b>Status:</b> <?= $order['status'] ?></p>
+
+            <h5 class="mt-4">Payment Details</h5>
+            <p><b>Card Type:</b> <?= $order['payment_card'] ?></p>
+            <p><b>Card Number:</b> <?= $order['card_number'] ?></p>
+
+            <p class="thank-msg mt-3">✅ Thank you for your order!</p>
+
+            <a href="user_dashboard.php" class="btn btn-primary">Return to Home</a>
+        </div>
+    </div>
+</body>
+
+</html>   
+
+
+
+
+
+
+user_dashboard.php
+
+<?php 
+session_start();
+include("config.php");
+
+// --- Check if user is logged in ---
+if(!isset($_SESSION["sid"]) || $_SESSION["sid"] == null){
+    header("Location: login.php");
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard - Stationery Shop</title>
+    <?php include("link.php")?>
+    <style>
+    .product-card {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        background: #fff;
+        transition: transform 0.2s;
+        height: 100%;
+    }
+
+    .product-card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-card img {
+        max-height: 180px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+    .product-card h6 {
+        font-size: 14px;
+        min-height: 40px;
+    }
+
+    .product-card p {
+        margin: 5px 0;
+    }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <!-- Header -->
+    <header class="bg-dark text-white p-2 d-flex justify-content-between align-items-center">
+        <div class="logo"> Stationery Shop</div>
+        <input type="text" placeholder="Search stationery items..." class="form-control w-50 mx-2">
+        <div>
+            <a href="u_cart.php" class="btn btn-warning btn-sm">Cart</a>
+            <a href="u_wishlist_add.php" class="btn btn-danger btn-sm">Wishlist</a>
+            <a href="u_profile.php" class="btn btn-light btn-sm">Profile</a>
+            <a href="logout.php" class="btn btn-outline-light btn-sm">Logout</a>
+        </div>
+    </header>
+
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Left side: Product grid -->
+            <div class="col-md-8">
+                <h4>Products</h4>
+                <div class="row">
+                    <?php
+                    $sql = "SELECT * FROM tblproducts";
+                    $result = $link->query($sql);
+
+                    while($row = $result->fetch_assoc()){
+                        echo "<div class='col-md-3 mb-4'>";
+                        echo "<div class='product-card'>";
+                        echo "<a href='?pid=".$row['pid']."'>
+                                <img src='images/".$row['image']."' class='img-fluid' alt='".$row['pname']."'>
+                            </a>";
+                        echo "<h6>".$row['pname']."</h6>";
+                        echo "<p class='text-success fw-bold'>₹".$row['price']."</p>";
+                        echo "<a href='?pid=".$row['pid']."' class='btn btn-sm btn-primary w-100'>View Details</a>";
+                        echo "</div>";
+                        echo "</div>";
+                    }
+                    ?>
+                </div>
+            </div>
+
+            <!-- Right side: Product Details -->
+            <div class="col-md-4">
+                <!-- <h4>Product Details</h4> -->
+                <?php
+                if(isset($_GET['pid'])){
+                    $pid = intval($_GET['pid']);
+                    $sql2 = "SELECT * FROM tblproducts WHERE pid=$pid";
+                    $res2 = $link->query($sql2);
+
+                    if($row2 = $res2->fetch_assoc()){
+                        echo "<div class='card p-3'>";
+                        echo "<img src='images/".$row2['image']."' class='img-fluid mb-2' alt='".$row2['pname']."'>";
+                        echo "<h5>".$row2['pname']."</h5>";
+                        echo "<p><b>Price:</b> ₹".$row2['price']."</p>";
+                        echo "<p><b>Size:</b> ".$row2['size']."</p>";
+                        echo "<p><b>Quantity:</b> ".$row2['qty']."</p>";
+                        echo "<p>".$row2['description']."</p>";
+                        echo "<a href='u_cart.php?add=".$row2['pid']."' class='btn btn-success btn-sm'>Add to Cart</a> ";
+                        echo "<a href='u_wishlist_add.php?pid=".$row2['pid']."' class='btn btn-danger btn-sm'> Wishlist</a>";
+                        echo "</div>";
+                    }
+                } else {
+                    // echo "<p>Select a product to view details.</p>";
+                }
+                ?>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
+
+
+
+
+<?php 
+session_start();
+include("config.php");
+
+if(!isset($_SESSION["sid"]) || $_SESSION["sid"] == null){
+    header("Location: login.php");
+    exit();
+}
+
+// Get category name from URL
+$c_name = isset($_GET['c_name']) ? $link->real_escape_string($_GET['c_name']) : "";
+
+// Step 1: Fetch category ID from name
+$cat_id = 0;
+if($c_name != ""){
+    $cat_sql = "SELECT c_id FROM tbl_category WHERE TRIM(LOWER(c_name)) = TRIM(LOWER('$c_name')) LIMIT 1";
+    $cat_res = $link->query($cat_sql);
+
+    if($cat_res && $cat_res->num_rows > 0){
+        $cat_row = $cat_res->fetch_assoc();
+        $cat_id = $cat_row['c_id']; // now we have category ID
+    } 
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title><?php echo $c_name; ?> - Category</title>
+    <?php include("link.php")?>
+    <style>
+    .product-card {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        background: #fff;
+        transition: transform 0.2s;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .product-card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-card img {
+        max-height: 180px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+    .product-card h6 {
+        font-size: 14px;
+        min-height: 40px;
+    }
+
+    .product-card .price {
+        color: green;
+        font-weight: bold;
+        margin: 5px 0;
+    }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <?php include("u_header.php")?>
+
+    <div class="container mt-4">
+        <div class="row">
+
+            <!-- Left side: Category list -->
+            <div class="col-md-3">
+                <h5>Categories</h5>
+                <ul class="list-group">
+                    <?php
+                $catRes = $link->query("SELECT * FROM tbl_category ORDER BY c_name ASC");
+                while($catRow = $catRes->fetch_assoc()){
+                    echo "<a href='category_products.php?c_name=".$catRow['c_name']."' 
+                              class='list-group-item list-group-item-action ".($c_name==$catRow['c_name']?"active":"")."'>
+                              ".$catRow['c_name']."
+                          </a>";
+                }
+                ?>
+                </ul>
+            </div>
+
+            <!-- Right side: Products -->
+            <div class="col-md-9">
+                <h4><?php echo $c_name; ?> Products</h4>
+                <div class="row">
+                    <?php
+                if($cat_id > 0){
+                    $sql = "SELECT * FROM tblproducts WHERE c_id = '$cat_id'";
+                    $result = $link->query($sql);
+
+                    if($result && $result->num_rows > 0){
+                        while($row = $result->fetch_assoc()){
+                            echo "<div class='col-md-3 mb-4'>";
+                            echo "<div class='product-card'>";
+                            echo "<a href='user_dashboard.php?pid=".$row['pid']."'>
+                                    <img src='images/".$row['image']."' class='img-fluid' alt='".$row['pname']."'>
+                                  </a>";
+                            echo "<h6>".$row['pname']."</h6>";
+                            echo "<p class='price'>₹".$row['price']."</p>";
+                            echo "<a href='user_dashboard.php?pid=".$row['pid']."' class='btn btn-sm btn-primary w-100'>View Details</a>";
+                            echo "</div>";
+                            echo "</div>";
+                        }
+                    } else {
+                        echo "<p class='text-danger'>No products found in this category.</p>";
+                    }
+                } else {
+                    echo "<p class='text-muted'>Please select a valid category.</p>";
+                }
+                ?>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <?php include("u_footer.php")?>
+
+</body>
+
+</html>
+
+
+
+
+
+<!-- <div class="Clients_bg_white">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="title">
+                            <h3>What Clients Say?</h3>
+                        </div>
+                    </div>
+                </div>
+                <div id="client_slider" class="carousel slide banner_Client" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#client_slider" data-slide-to="0" class="active"></li>
+                        <li data-target="#client_slider" data-slide-to="1"></li>
+                        <li data-target="#client_slider" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="container">
+                                <div class="carousel-caption text-bg">
+                                    <div class="img_bg">
+                                        <i><img src="images/lllll.png" /><span>Jone Due<br><strong
+                                                    class="date">12/02/2019</strong></span></i>
+
+                                    </div>
+
+                                    <p>You guys rock! Thank you for making it painless, pleasant and most of all hassle
+                                        free! I
+                                        wish I would have thought of it first. I am really satisfied with my first
+                                        laptop
+                                        service.<br>
+                                        You guys rock! Thank you for making it painless, pleasant and most of all hassle
+                                        free! I
+                                        wish I would have thought of it first. I am </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="container">
+                                <div class="carousel-caption text-bg">
+                                    <div class="img_bg">
+                                        <i><img src="images/lllll.png" /><span>Jone Due<br><strong
+                                                    class="date">12/02/2019</strong></span></i>
+
+                                    </div>
+                                    <p>You guys rock! Thank you for making it painless, pleasant and most of all hassle
+                                        free! I
+                                        wish I would have thought of it first. I am really satisfied with my first
+                                        laptop
+                                        service.<br>
+                                        You guys rock! Thank you for making it painless, pleasant and most of all hassle
+                                        free! I
+                                        wish I would have thought of it first. I am </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="container">
+                                <div class="carousel-caption text-bg">
+                                    <div class="img_bg">
+                                        <i><img src="images/lllll.png" /><span>Jone Due<br><strong
+                                                    class="date">12/02/2019</strong></span></i>
+
+                                    </div>
+                                    <p>You guys rock! Thank you for making it painless, pleasant and most of all hassle
+                                        free! I
+                                        wish I would have thought of it first. I am really satisfied with my first
+                                        laptop
+                                        service.<br>
+                                        You guys rock! Thank you for making it painless, pleasant and most of all hassle
+                                        free! I
+                                        wish I would have thought of it first. I am </p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div> -->

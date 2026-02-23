@@ -1,0 +1,94 @@
+<?php
+include("config.php");
+
+// Step-1: check karo ke category name aavyo che ke nai
+if (isset($_GET['c_name']) && !empty($_GET['c_name'])) {
+    $cat = mysqli_real_escape_string($link, $_GET['c_name']);
+} else {
+    // Default category = Pencil
+    $cat = "Pencil";
+}
+
+// Step-2: category ID fetch karo
+$catQuery = "SELECT c_id FROM tbl_category WHERE TRIM(LOWER(c_name)) = TRIM(LOWER('$cat')) LIMIT 1";
+$catResult = mysqli_query($link, $catQuery);
+
+if ($catResult && mysqli_num_rows($catResult) > 0) {
+    $catRow = mysqli_fetch_assoc($catResult);
+    $cat_id = $catRow['c_id'];
+
+    // Step-3: products fetch karo using category ID
+    $sql = "SELECT * FROM tblproducts WHERE c_id='$cat_id'";
+    $result = mysqli_query($link, $sql);
+} else {
+    // Jo category na male to empty set
+    $result = false;
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title><?php echo $cat; ?> Products</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+    .product-card {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 20px;
+        text-align: center;
+        transition: 0.3s;
+        background: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+    .price {
+        color: green;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    </style>
+</head>
+
+<body class="container py-4">
+
+    <h2 class="mb-4"><?php echo $cat; ?> Products</h2>
+    <div class="row">
+        <?php 
+    if($result && mysqli_num_rows($result) > 0){
+        while($row = mysqli_fetch_assoc($result)){ ?>
+        <div class="col-md-3 col-sm-6">
+            <div class="product-card">
+                <img src="images/<?php echo $row['image']; ?>" alt="<?php echo $row['pname']; ?>">
+                <h5><?php echo $row['pname']; ?></h5>
+                <p class="price">₹<?php echo $row['saleprice']; ?></p>
+                <a href="product_details.php?id=<?php echo $row['pid']; ?>" class="btn btn-primary btn-sm">View
+                    Details</a>
+            </div>
+        </div>
+        <?php } 
+    } else { ?>
+        <p class="text-danger">No products found in this category.</p>
+        <?php } ?>
+    </div>
+
+    <a href="user_dashboard.php" class="btn btn-secondary mt-3">Back to Home</a>
+
+</body>
+
+</html>

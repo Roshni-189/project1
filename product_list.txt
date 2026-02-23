@@ -1,0 +1,65 @@
+<?php
+include("config.php");
+
+// category get karo (Pencil, Bag, Eraser...)
+$cat = mysqli_real_escape_string($link, $_GET['category']);
+
+// product fetch query
+$sql = "SELECT * FROM tblproducts WHERE pname='$cat'";
+$result = mysqli_query($link, $sql);
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><?php echo $cat; ?> Products</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+    .product-card {
+      border:1px solid #ddd;
+      border-radius:10px;
+      padding:15px;
+      margin-bottom:20px;
+      text-align:center;
+      transition:0.3s;
+      background:#fff;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    .product-card:hover {
+      transform:scale(1.05);
+      box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    }
+    .product-card img {
+      width:100%;
+      height:200px;
+      object-fit:contain;
+      margin-bottom:10px;
+    }
+    .price {
+      color:green;
+      font-weight:bold;
+      font-size:18px;
+    }
+  </style>
+</head>
+<body class="container py-4">
+
+  <h2 class="mb-4"><?php echo $cat; ?> Products</h2>
+  <div class="row">
+    <?php while($row = mysqli_fetch_assoc($result)){ ?>
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card">
+          <img src="uploads/<?php echo $row['image']; ?>" alt="<?php echo $row['pname']; ?>">
+          <h5><?php echo $row['pname']; ?></h5>
+          <p class="price">₹<?php echo $row['saleprice']; ?></p>
+          <a href="product_details.php?id=<?php echo $row['pid']; ?>" class="btn btn-primary btn-sm">View Details</a>
+        </div>
+      </div>
+    <?php } ?>
+  </div>
+
+  <a href="index.php" class="btn btn-secondary mt-3">Back to Home</a>
+
+</body>
+</html>

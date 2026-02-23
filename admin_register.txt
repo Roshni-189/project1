@@ -1,0 +1,109 @@
+<?php include("config.php"); ?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php include("link.php"); ?>
+    <title>Register</title>
+</head>
+
+<?php
+if (isset($_POST["btnregister"])) {
+    $aname = trim($_POST["txtsname"]);
+    $email = trim($_POST["txtemail"]);
+    $city  = $_POST["city"];
+    $pass  = $_POST["txtpassword"];
+    $cpass = $_POST["txtcpassword"];
+
+    $error = false;  
+
+    if ($aname == "" || $email == "" || $city == "" || $pass == "") {
+        echo "<script>alert('Please Fill All Fields');</script>";
+        $error = true;
+    }
+    if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        echo "<script>alert('Invalid Email Format');</script>";
+        $error = true;
+    }
+    if (!preg_match("/^[a-zA-Z ]*$/", $aname)) {
+        echo "<script>alert('Invalid Name Format');</script>";
+        $error = true;
+    }
+    if (strlen($pass) < 6) {
+        echo "<script>alert('Password must be at least 6 characters');</script>";
+        $error = true;
+    }
+    if ($pass !== $cpass) {
+        echo "<script>alert('Password and Confirm Password do not match');</script>";
+        $error = true;
+    }
+
+    if (!$error) {
+        $insert_query = "INSERT INTO adminlogin (aname, email, city, pass) 
+                         VALUES ('$aname', '$email', '$city', '$pass')";
+        if (mysqli_query($link, $insert_query)) {
+            echo "<script>alert('Registration Successful'); </script>";
+            header("Location: admin_login.php");
+        } else {
+            echo "<script>alert('Error in Registration: " . mysqli_error($link) . "');</script>";
+        }
+        mysqli_close($link);
+    }
+}
+?>
+
+<body id="page-top">
+    <?php include("header.php"); ?>
+    <br><br>
+
+    <section class="page-section portfolio" id="portfolio">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-7">
+
+                    <form id="registerForm" method="post">
+                        <div class="form-floating mb-3">
+                            <input class="form-control" id="txtsname" name="txtsname" type="text"
+                                placeholder="First Name" required />
+                            <label for="txtsname">First Name</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input class="form-control" id="txtemail" name="txtemail" type="email"
+                                placeholder="name@example.com" required />
+                            <label for="txtemail">Email address</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input class="form-control" id="city" name="city" type="text"
+                                placeholder="Enter Your City" required />
+                            <label for="city">Enter Your City</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input class="form-control" id="txtpassword" name="txtpassword" type="password"
+                                placeholder="Password" required />
+                            <label for="txtpassword">Password</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input class="form-control" id="txtcpassword" name="txtcpassword" type="password"
+                                placeholder="Confirm Password" required />
+                            <label for="txtcpassword">Confirm Password</label>
+                        </div>
+
+                        <button class="btn btn-primary btn-xl" type="submit" name="btnregister">Register</button>
+                        <a href="login.php" class="btn btn-secondary btn-xl">Already User ? Login Here</a>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <?php include("footer.php"); ?>
+</body>
+
+</html>

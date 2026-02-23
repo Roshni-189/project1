@@ -1,0 +1,7 @@
+<?php
+include("config.php");
+$id=$_GET['id'];
+mysqli_query($link,"DELETE FROM tblproducts WHERE pid=$id");
+header("location:a_manage_product.php");
+exit;
+?>
